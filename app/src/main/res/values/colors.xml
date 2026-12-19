@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="md_primary">#2563EB</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#DCE6FF</color>
+    <color name="md_on_primary_container">#001B3E</color>
+    <color name="md_secondary">#4F5B75</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#D7E3FF</color>
+    <color name="md_on_secondary_container">#0B1B33</color>
+    <color name="md_surface">#FCFCFF</color>
+    <color name="md_on_surface">#1A1C1E</color>
+    <color name="md_surface_variant">#E1E2EC</color>
+    <color name="md_on_surface_variant">#44474F</color>
+    <color name="md_surface_container_lowest">#FFFFFF</color>
+    <color name="md_surface_container_low">#F8F9FD</color>
+    <color name="md_surface_container">#F1F3F9</color>
+    <color name="md_surface_container_high">#E9EBF3</color>
+    <color name="md_surface_container_highest">#E2E4ED</color>
+    <color name="md_outline">#74777F</color>
+    <color name="md_outline_variant">#C7CAD4</color>
+    <color name="md_outline_soft">#D7DAE3</color>
+    <color name="md_error">#BA1A1A</color>
+    <color name="md_on_error">#FFFFFF</color>
+    <color name="md_error_container">#FFDAD6</color>
+    <color name="md_on_error_container">#410002</color>
+    <color name="md_nav_bar">#1A1C1E</color>
+
+    <color name="root_ok">#146C43</color>
+    <color name="root_error">#BA1A1A</color>
+    <color name="root_warn">#8A5300</color>
+
+    <color name="ic_launcher_background">#2563EB</color>
+</resources>
